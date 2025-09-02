@@ -1,6 +1,3 @@
-
-# requirments
-
 !pip install -q tensorflow scikit-learn pandas matplotlib seaborn joblib
 
 import os, re, joblib, warnings, numpy as np, pandas as pd, matplotlib.pyplot as plt, seaborn as sns
